@@ -1,0 +1,8 @@
+{
+  "appId": "app.mesa7.kosher",
+  "appName": "Mesa",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

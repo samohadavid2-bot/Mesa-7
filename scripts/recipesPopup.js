@@ -1,4 +1,6 @@
-import add from './searchPage.js';
+import add from './tracker.js';
+import { getKosherType, kosherLabel } from './recipeMeta.js';
+import { ingredientHe } from './ingredients.js';
 
 // פותח את הפופאפ
 export function openRecipePopup(recipe) {
@@ -19,8 +21,8 @@ export function openRecipePopup(recipe) {
   const addBtn = container.querySelector(".addButton");
   if (addBtn) { 
     addBtn.addEventListener("click", () => {
+      add(recipe);
       window.location.href = "./index.html";
-      add(recipe)
     });
   }
 
@@ -72,6 +74,7 @@ export function getRecipePopupHTML(recipe) {
 
         <div class="popup-meta">
           <span>⏱ ${recipe.prepTime} min</span>
+          <span class="kosher-badge inline kosher-${getKosherType(recipe)}">${kosherLabel(getKosherType(recipe))}</span>
         </div>
 
         <div class="popup-nutrition">
@@ -98,7 +101,10 @@ export function getRecipePopupHTML(recipe) {
         <p class="groceiesTitle">Ingredients</p>
         <ul class="groceies">
           ${recipe.ingredients
-            .map(i => `<li>${i.item} – ${i.amount}</li>`)
+            .map(i => {
+              const he = ingredientHe(i.item);
+              return `<li>${i.item} – ${i.amount}${he ? ` <span class="heName" dir="rtl">${he}</span>` : ""}</li>`;
+            })
             .join("")}
         </ul>
 

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mesa</string>
+    <string name="title_activity_main">Mesa</string>
+    <string name="package_name">app.mesa7.kosher</string>
+    <string name="custom_url_scheme">app.mesa7.kosher</string>
+</resources>
