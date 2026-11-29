@@ -542,3 +542,21 @@ body .header {
 .chipLabel bdi:first-child {
   font-weight: 700;
 }
+
+.showMoreBtn {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid #bfdbfe;
+  background: #ffffff;
+  color: #1e40af;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.showMoreBtn[hidden] {
+  display: none;
+}

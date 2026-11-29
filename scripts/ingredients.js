@@ -401,7 +401,8 @@ export function matchRecipe(recipe, haveKeys, haveSet = buildHave(haveKeys)) {
     }
   }
   const total = have.length + missing.length;
-  return { recipe, have, missing, fromFridge, score: total ? have.length / total : 0 };
+  const score = total ? have.length / total : 0;
+  return { recipe, have, missing, fromFridge, score, percent: Math.round(score * 100) };
 }
 
 /** Rank all recipes by how cookable they are with what the user has. */

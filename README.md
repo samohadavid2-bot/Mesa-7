@@ -1,6 +1,6 @@
 # Mesa
 
-A kosher, fitness-focused meal tracker. Track calories and macros, browse 300+ kosher recipes, and photograph your fridge to see what you can cook right now.
+A kosher, fitness-focused meal tracker. Track calories and macros, browse 400+ kosher recipes, and photograph your fridge to see what you can cook right now.
 
 ## Pages
 
@@ -16,6 +16,8 @@ A kosher, fitness-focused meal tracker. Track calories and macros, browse 300+ k
 - **Quick pick**: on the Fridge page, tap items by shelf (dairy, meat & fish, vegetables...). Every item has a Hebrew name and an emoji.
 - **Voice**: tap 🎤 and say what you have in Hebrew, e.g. "ביצים, קוטג', עגבניות ומלפפונים". The Android app uses the phone's own speech recognizer (`@capacitor-community/speech-recognition`); in Chrome it uses the Web Speech API.
 - **Typing**: Hebrew or English, with suggestions.
+
+Once you've entered what you have, every recipe (on the Fridge and Search pages) shows **what % of its ingredients you already have**, with a progress bar, and the Search page can sort by it.
 
 Hebrew names and words for every ingredient live in `scripts/ingredientsHe.js`. The Search page also understands Hebrew ("קוטג'" finds every cottage cheese recipe), and the recipe popup shows the Hebrew name next to each ingredient.
 
@@ -53,5 +55,7 @@ The app is wrapped with [Capacitor](https://capacitorjs.com/) (`android/` folder
 npm install
 npm run apk        # copies the site to www/, syncs it into android/, runs ./gradlew assembleDebug
 ```
+
+The app icon and splash screen are drawn in `assets-src/icon.svg`.
 
 The APK ends up at `android/app/build/outputs/apk/debug/app-debug.apk`. After changing any HTML/JS/CSS, run `npm run apk` again.

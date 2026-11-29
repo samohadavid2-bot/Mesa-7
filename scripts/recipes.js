@@ -5007,6 +5007,1905 @@ const recipes = [
   },
   // more breakfast recipes end
 
+  // easy breakfasts with few ingredients (kosher) start
+  {
+    id: 326,
+    name: "Fried Eggs on Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Olive oil", amount: "1 tsp" },
+      { item: "Salt and pepper", amount: "to taste" }
+    ],
+    instructions: "Toast the bread.\nFry the eggs in olive oil until the whites set.\nPlace eggs on toast.\nSeason and serve.",
+    protein: 16,
+    carbs: 28,
+    fat: 14,
+    calories: 302,
+    prepTime: 7,
+    image: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800"
+  },
+  {
+    id: 327,
+    name: "Soft-Boiled Eggs with Toast Soldiers",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Butter", amount: "1 tsp" },
+      { item: "Salt", amount: "pinch" }
+    ],
+    instructions: "Boil eggs for 6 minutes.\nToast and butter the bread, cut into strips.\nCrack the egg tops off.\nDip the toast strips and enjoy.",
+    protein: 15,
+    carbs: 26,
+    fat: 16,
+    calories: 308,
+    prepTime: 8,
+    image: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800"
+  },
+  {
+    id: 328,
+    name: "Egg & Tomato Scramble",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Tomato, diced", amount: "1 tomato" },
+      { item: "Green onion, sliced", amount: "1 stalk" },
+      { item: "Olive oil", amount: "1 tsp" }
+    ],
+    instructions: "Soften tomato in olive oil for 2 minutes.\nAdd beaten eggs.\nStir gently until just set.\nTop with green onion.",
+    protein: 14,
+    carbs: 6,
+    fat: 14,
+    calories: 206,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/25906336/pexels-photo-25906336.jpeg"
+  },
+  {
+    id: 329,
+    name: "Spinach & Feta Omelette",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Eggs", amount: "3 eggs" },
+      { item: "Spinach", amount: "1 cup" },
+      { item: "Feta cheese", amount: "25g" },
+      { item: "Olive oil spray", amount: "1 spray" }
+    ],
+    instructions: "Wilt spinach in a sprayed pan.\nPour in beaten eggs.\nCook until almost set, add feta.\nFold and serve.",
+    protein: 22,
+    carbs: 3,
+    fat: 18,
+    calories: 262,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/6294366/pexels-photo-6294366.jpeg"
+  },
+  {
+    id: 330,
+    name: "Cheese Omelette Sandwich",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Yellow cheese (light)", amount: "20g" },
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Tomato, sliced", amount: "1/2 tomato" }
+    ],
+    instructions: "Make a thin omelette and add cheese.\nFold to fit the bread.\nToast the bread.\nFill with omelette and tomato.",
+    protein: 26,
+    carbs: 28,
+    fat: 18,
+    calories: 378,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/17322390/pexels-photo-17322390.jpeg"
+  },
+  {
+    id: 331,
+    name: "Egg in a Hole",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Oil for cooking", amount: "1 tsp" },
+      { item: "Salt and pepper", amount: "to taste" }
+    ],
+    instructions: "Cut a hole in the center of each slice.\nToast slices in an oiled pan.\nCrack an egg into each hole.\nFlip after 2 minutes, cook 1 more minute.",
+    protein: 14,
+    carbs: 26,
+    fat: 12,
+    calories: 268,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/3636958/pexels-photo-3636958.jpeg"
+  },
+  {
+    id: 332,
+    name: "Scrambled Eggs with Cottage",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Eggs", amount: "3 eggs" },
+      { item: "Cottage cheese 5%", amount: "60g" },
+      { item: "Green onion, sliced", amount: "1 stalk" },
+      { item: "Whole wheat bread", amount: "1 slice" }
+    ],
+    instructions: "Whisk eggs with cottage cheese.\nScramble on low heat until creamy.\nTop with green onion.\nServe with toast.",
+    protein: 30,
+    carbs: 8,
+    fat: 15,
+    calories: 287,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/34871730/pexels-photo-34871730.jpeg"
+  },
+  {
+    id: 333,
+    name: "Mushroom Scrambled Eggs",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "3 eggs" },
+      { item: "Mushrooms, sliced", amount: "1 cup" },
+      { item: "Onion, diced", amount: "1/4 onion" },
+      { item: "Olive oil", amount: "1 tsp" }
+    ],
+    instructions: "Sauté onion and mushrooms 5 minutes.\nAdd beaten eggs.\nScramble until set.\nSeason and serve.",
+    protein: 20,
+    carbs: 6,
+    fat: 15,
+    calories: 239,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/25906336/pexels-photo-25906336.jpeg"
+  },
+  {
+    id: 334,
+    name: "Egg White Omelette with Peppers",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Egg whites", amount: "6 whites" },
+      { item: "Bell pepper, diced", amount: "1/2 pepper" },
+      { item: "Green onion, sliced", amount: "1 stalk" },
+      { item: "Olive oil spray", amount: "1 spray" }
+    ],
+    instructions: "Sauté pepper for 2 minutes.\nPour in egg whites.\nAdd green onion when almost set.\nFold and serve.",
+    protein: 22,
+    carbs: 8,
+    fat: 3,
+    calories: 147,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/10756661/pexels-photo-10756661.jpeg"
+  },
+  {
+    id: 335,
+    name: "Hard-Boiled Eggs & Avocado Plate",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Avocado", amount: "1/2 avocado" },
+      { item: "Tomato", amount: "1 tomato" },
+      { item: "Salt and pepper", amount: "to taste" }
+    ],
+    instructions: "Boil eggs for 9 minutes and peel.\nSlice avocado and tomato.\nArrange everything on a plate.\nSeason and serve.",
+    protein: 15,
+    carbs: 10,
+    fat: 24,
+    calories: 316,
+    prepTime: 12,
+    image: "https://images.pexels.com/photos/30472978/pexels-photo-30472978.jpeg"
+  },
+  {
+    id: 336,
+    name: "10-Minute Shakshuka",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Tomato sauce", amount: "1 cup" },
+      { item: "Garlic, minced", amount: "1 clove" },
+      { item: "Paprika", amount: "1 tsp" },
+      { item: "Olive oil", amount: "1 tsp" }
+    ],
+    instructions: "Warm garlic and paprika in oil.\nAdd tomato sauce and simmer 3 minutes.\nCrack in the eggs.\nCover and cook 5 minutes.",
+    protein: 14,
+    carbs: 14,
+    fat: 14,
+    calories: 238,
+    prepTime: 12,
+    image: "https://images.pexels.com/photos/30892286/pexels-photo-30892286.jpeg"
+  },
+  {
+    id: 337,
+    name: "Egg & Hummus Pita",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Pita bread", amount: "1 pita" },
+      { item: "Eggs, hard-boiled", amount: "2 eggs" },
+      { item: "Hummus", amount: "2 tbsp" },
+      { item: "Cucumber, sliced", amount: "1/2 cucumber" }
+    ],
+    instructions: "Boil eggs for 9 minutes and slice.\nSpread hummus inside the pita.\nFill with egg and cucumber.\nAdd salt and serve.",
+    protein: 20,
+    carbs: 40,
+    fat: 18,
+    calories: 402,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/1618898/pexels-photo-1618898.jpeg"
+  },
+  {
+    id: 338,
+    name: "Turkey Pastrami & Egg Sandwich",
+    mealType: "breakfast",
+    kosher: "meat",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Sliced turkey breast", amount: "40g" },
+      { item: "Mustard", amount: "1 tsp" },
+      { item: "Lettuce", amount: "2 leaves" }
+    ],
+    instructions: "Fry or scramble the eggs.\nSpread mustard on the bread.\nLayer lettuce, turkey and eggs.\nClose and serve.",
+    protein: 28,
+    carbs: 28,
+    fat: 12,
+    calories: 332,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/31150259/pexels-photo-31150259.jpeg"
+  },
+  {
+    id: 339,
+    name: "Zucchini Egg Fritters",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Zucchini, grated", amount: "1 zucchini" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Flour", amount: "2 tbsp" },
+      { item: "Oil for cooking", amount: "1 tsp" }
+    ],
+    instructions: "Squeeze water out of the zucchini.\nMix with eggs, flour and salt.\nFry spoonfuls 2-3 minutes per side.\nServe warm.",
+    protein: 16,
+    carbs: 14,
+    fat: 12,
+    calories: 228,
+    prepTime: 15,
+    image: "https://images.pexels.com/photos/25906336/pexels-photo-25906336.jpeg"
+  },
+  {
+    id: 340,
+    name: "Potato & Egg Skillet",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Potato, diced small", amount: "1 potato" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Onion, diced", amount: "1/4 onion" },
+      { item: "Olive oil", amount: "1 tsp" }
+    ],
+    instructions: "Fry potato and onion covered for 10 minutes.\nMake 2 wells and crack in the eggs.\nCover and cook 4 minutes.\nSeason and serve.",
+    protein: 16,
+    carbs: 30,
+    fat: 14,
+    calories: 310,
+    prepTime: 20,
+    image: "https://images.pexels.com/photos/6529692/pexels-photo-6529692.jpeg"
+  },
+  {
+    id: 341,
+    name: "Egg & Cheese Breakfast Roll",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat roll", amount: "1 roll" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Yellow cheese (light)", amount: "20g" },
+      { item: "Tomato, sliced", amount: "2 slices" }
+    ],
+    instructions: "Fry the egg.\nSlice and toast the roll.\nAdd cheese while the egg is hot.\nFill the roll with egg, cheese and tomato.",
+    protein: 24,
+    carbs: 30,
+    fat: 16,
+    calories: 360,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/17322390/pexels-photo-17322390.jpeg"
+  },
+  {
+    id: 342,
+    name: "Tuna & Egg Scramble",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Canned tuna in water", amount: "1/2 can" },
+      { item: "Green onion, sliced", amount: "1 stalk" },
+      { item: "Olive oil", amount: "1 tsp" }
+    ],
+    instructions: "Warm drained tuna in olive oil.\nAdd beaten eggs.\nScramble until set.\nTop with green onion.",
+    protein: 36,
+    carbs: 2,
+    fat: 12,
+    calories: 260,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/23884202/pexels-photo-23884202.jpeg"
+  },
+  {
+    id: 343,
+    name: "Feta & Tomato Egg Wrap",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat tortilla", amount: "1 tortilla" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Feta cheese", amount: "25g" },
+      { item: "Tomato, diced", amount: "1/2 tomato" }
+    ],
+    instructions: "Scramble the eggs.\nWarm the tortilla.\nFill with eggs, feta and tomato.\nRoll up and serve.",
+    protein: 24,
+    carbs: 30,
+    fat: 18,
+    calories: 378,
+    prepTime: 10,
+    image: "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800"
+  },
+  {
+    id: 344,
+    name: "Egg Salad on Crackers",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs, hard-boiled", amount: "2 eggs" },
+      { item: "Light mayonnaise", amount: "1 tbsp" },
+      { item: "Whole grain crackers", amount: "4 crackers" },
+      { item: "Green onion, sliced", amount: "1 stalk" }
+    ],
+    instructions: "Chop the eggs.\nMix with mayonnaise, green onion and salt.\nSpoon onto crackers.\nServe right away.",
+    protein: 16,
+    carbs: 20,
+    fat: 16,
+    calories: 288,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/31150259/pexels-photo-31150259.jpeg"
+  },
+  {
+    id: 345,
+    name: "Sweet Potato & Egg Bowl",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Sweet potato, cubed", amount: "1 small" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Spinach", amount: "1 cup" },
+      { item: "Olive oil", amount: "1 tsp" }
+    ],
+    instructions: "Microwave sweet potato 4 minutes, then pan-fry until golden.\nAdd spinach to wilt.\nFry the eggs alongside.\nServe in a bowl.",
+    protein: 15,
+    carbs: 30,
+    fat: 10,
+    calories: 270,
+    prepTime: 15,
+    image: "https://images.pexels.com/photos/6529692/pexels-photo-6529692.jpeg"
+  },
+  {
+    id: 346,
+    name: "Malawach with Grated Tomato & Egg",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Malawach (frozen)", amount: "1 sheet" },
+      { item: "Tomato, grated", amount: "1 tomato" },
+      { item: "Schug (hot sauce)", amount: "1 tsp" },
+      { item: "Egg, hard-boiled", amount: "1 egg" }
+    ],
+    instructions: "Fry malawach in a dry pan until golden.\nGrate the tomato and salt it.\nBoil the egg and halve it.\nServe malawach with tomato, egg and schug.",
+    protein: 10,
+    carbs: 40,
+    fat: 26,
+    calories: 434,
+    prepTime: 15,
+    image: "https://images.pexels.com/photos/6419603/pexels-photo-6419603.jpeg"
+  },
+  {
+    id: 347,
+    name: "Za'atar Scrambled Eggs",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Za'atar", amount: "1 tsp" },
+      { item: "Olive oil", amount: "1 tsp" },
+      { item: "Salt", amount: "pinch" }
+    ],
+    instructions: "Whisk eggs with salt.\nScramble in olive oil.\nSprinkle za'atar on top.\nServe with bread or vegetables.",
+    protein: 13,
+    carbs: 2,
+    fat: 14,
+    calories: 186,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/32106689/pexels-photo-32106689.jpeg"
+  },
+  {
+    id: 348,
+    name: "Cheesy Egg Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "1 slice" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Yellow cheese (light)", amount: "30g" },
+      { item: "Tomato, sliced", amount: "2 slices" }
+    ],
+    instructions: "Fry the egg.\nTop bread with cheese and toast until melted.\nAdd tomato and the egg.\nSeason and serve.",
+    protein: 22,
+    carbs: 26,
+    fat: 16,
+    calories: 336,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/17322390/pexels-photo-17322390.jpeg"
+  },
+  {
+    id: 349,
+    name: "Avocado & Egg Rice Cakes",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Rice cakes", amount: "2 cakes" },
+      { item: "Avocado", amount: "1/2 avocado" },
+      { item: "Egg, hard-boiled", amount: "1 egg" },
+      { item: "Salt and pepper", amount: "to taste" }
+    ],
+    instructions: "Mash avocado with salt.\nSpread on rice cakes.\nTop with sliced egg.\nAdd pepper and serve.",
+    protein: 10,
+    carbs: 22,
+    fat: 14,
+    calories: 254,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/1321942/pexels-photo-1321942.jpeg"
+  },
+  {
+    id: 350,
+    name: "Herb Omelette",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs", amount: "3 eggs" },
+      { item: "Fresh parsley, chopped", amount: "1 tbsp" },
+      { item: "Fresh dill, chopped", amount: "1 tbsp" },
+      { item: "Oil for cooking", amount: "1 tsp" }
+    ],
+    instructions: "Whisk eggs with herbs and salt.\nPour into a hot oiled pan.\nCook until set, fold.\nServe.",
+    protein: 18,
+    carbs: 1,
+    fat: 16,
+    calories: 220,
+    prepTime: 6,
+    image: "https://images.pexels.com/photos/18109104/pexels-photo-18109104.jpeg"
+  },
+  {
+    id: 351,
+    name: "Avocado & Feta Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Avocado", amount: "1/2 avocado" },
+      { item: "Feta cheese", amount: "20g" },
+      { item: "Lemon juice", amount: "1 tsp" }
+    ],
+    instructions: "Toast the bread.\nMash avocado with lemon and salt.\nSpread on toast.\nCrumble feta on top.",
+    protein: 10,
+    carbs: 28,
+    fat: 20,
+    calories: 332,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/1321942/pexels-photo-1321942.jpeg"
+  },
+  {
+    id: 352,
+    name: "Peanut Butter & Honey Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Peanut butter", amount: "1.5 tbsp" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Toast the bread.\nSpread peanut butter.\nDrizzle honey.\nServe.",
+    protein: 10,
+    carbs: 36,
+    fat: 16,
+    calories: 328,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/13689952/pexels-photo-13689952.jpeg"
+  },
+  {
+    id: 353,
+    name: "Labneh, Cucumber & Olive Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Labneh", amount: "3 tbsp" },
+      { item: "Cucumber, sliced", amount: "1/2 cucumber" },
+      { item: "Olives, sliced", amount: "5 olives" },
+      { item: "Za'atar", amount: "1/2 tsp" }
+    ],
+    instructions: "Toast the bread.\nSpread labneh.\nTop with cucumber and olives.\nSprinkle za'atar.",
+    protein: 10,
+    carbs: 28,
+    fat: 12,
+    calories: 260,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/7936963/pexels-photo-7936963.jpeg"
+  },
+  {
+    id: 354,
+    name: "Cream Cheese & Tomato Bagel",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bagel", amount: "1 bagel" },
+      { item: "Light cream cheese", amount: "2 tbsp" },
+      { item: "Tomato, sliced", amount: "1 tomato" },
+      { item: "Black pepper", amount: "pinch" }
+    ],
+    instructions: "Slice and toast the bagel.\nSpread cream cheese.\nAdd tomato slices.\nSeason with pepper.",
+    protein: 12,
+    carbs: 52,
+    fat: 10,
+    calories: 346,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/6412960/pexels-photo-6412960.jpeg"
+  },
+  {
+    id: 355,
+    name: "Tuna Salad Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Canned tuna in water", amount: "1 can" },
+      { item: "Light mayonnaise", amount: "1 tbsp" },
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Pickles, chopped", amount: "1 pickle" }
+    ],
+    instructions: "Mix tuna, mayonnaise and pickles.\nToast the bread.\nSpread tuna salad on top.\nServe.",
+    protein: 30,
+    carbs: 28,
+    fat: 10,
+    calories: 322,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/1647163/pexels-photo-1647163.jpeg"
+  },
+  {
+    id: 356,
+    name: "Hummus & Tomato Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Hummus", amount: "3 tbsp" },
+      { item: "Tomato, sliced", amount: "1 tomato" },
+      { item: "Paprika", amount: "pinch" }
+    ],
+    instructions: "Toast the bread.\nSpread hummus.\nTop with tomato.\nSprinkle paprika and salt.",
+    protein: 10,
+    carbs: 34,
+    fat: 10,
+    calories: 266,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/34861560/pexels-photo-34861560.jpeg"
+  },
+  {
+    id: 357,
+    name: "Tahini & Silan Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Tahini", amount: "1 tbsp" },
+      { item: "Silan (date syrup)", amount: "1 tbsp" }
+    ],
+    instructions: "Toast the bread.\nSpread raw tahini.\nDrizzle silan on top.\nServe.",
+    protein: 8,
+    carbs: 40,
+    fat: 14,
+    calories: 318,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/13689952/pexels-photo-13689952.jpeg"
+  },
+  {
+    id: 358,
+    name: "Banana Cinnamon Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Banana, sliced", amount: "1 banana" },
+      { item: "Cinnamon", amount: "1/2 tsp" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Toast the bread.\nLayer banana slices.\nSprinkle cinnamon.\nDrizzle honey.",
+    protein: 8,
+    carbs: 48,
+    fat: 4,
+    calories: 260,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/20605008/pexels-photo-20605008.jpeg"
+  },
+  {
+    id: 359,
+    name: "White Cheese & Jam Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "White cheese 5%", amount: "60g" },
+      { item: "Jam", amount: "1 tbsp" }
+    ],
+    instructions: "Toast the bread.\nSpread white cheese.\nAdd a thin layer of jam.\nServe.",
+    protein: 14,
+    carbs: 40,
+    fat: 4,
+    calories: 252,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/7936963/pexels-photo-7936963.jpeg"
+  },
+  {
+    id: 360,
+    name: "Light Grilled Cheese",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Yellow cheese (light)", amount: "40g" },
+      { item: "Olive oil spray", amount: "1 spray" }
+    ],
+    instructions: "Put cheese between the bread slices.\nSpray the outside.\nToast in a pan 2-3 minutes per side.\nCut and serve.",
+    protein: 18,
+    carbs: 30,
+    fat: 14,
+    calories: 318,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/4409303/pexels-photo-4409303.jpeg"
+  },
+  {
+    id: 361,
+    name: "Smoked Salmon & Labneh Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Labneh", amount: "2 tbsp" },
+      { item: "Smoked salmon", amount: "50g" },
+      { item: "Fresh dill", amount: "1 tsp" }
+    ],
+    instructions: "Toast the bread.\nSpread labneh.\nTop with smoked salmon.\nAdd dill and pepper.",
+    protein: 20,
+    carbs: 28,
+    fat: 12,
+    calories: 300,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/31584178/pexels-photo-31584178.jpeg"
+  },
+  {
+    id: 362,
+    name: "Pesto & Mozzarella Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Pesto", amount: "1 tbsp" },
+      { item: "Mozzarella", amount: "40g" },
+      { item: "Tomato, sliced", amount: "1/2 tomato" }
+    ],
+    instructions: "Spread pesto on bread.\nTop with tomato and mozzarella.\nToast until cheese melts.\nServe warm.",
+    protein: 18,
+    carbs: 28,
+    fat: 18,
+    calories: 346,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/4409303/pexels-photo-4409303.jpeg"
+  },
+  {
+    id: 363,
+    name: "Sardine Toast with Lemon",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Canned sardines", amount: "1/2 can" },
+      { item: "Lemon juice", amount: "1 tsp" },
+      { item: "Fresh parsley", amount: "1 tbsp" }
+    ],
+    instructions: "Toast the bread.\nMash sardines lightly with lemon.\nSpread on toast.\nTop with parsley.",
+    protein: 20,
+    carbs: 26,
+    fat: 14,
+    calories: 310,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/6705350/pexels-photo-6705350.jpeg"
+  },
+  {
+    id: 364,
+    name: "Turkey & Cucumber Sandwich",
+    mealType: "breakfast",
+    kosher: "meat",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Sliced turkey breast", amount: "60g" },
+      { item: "Cucumber, sliced", amount: "1/2 cucumber" },
+      { item: "Mustard", amount: "1 tsp" }
+    ],
+    instructions: "Spread mustard on the bread.\nLayer turkey and cucumber.\nClose the sandwich.\nCut and serve.",
+    protein: 22,
+    carbs: 30,
+    fat: 6,
+    calories: 262,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/4955260/pexels-photo-4955260.jpeg"
+  },
+  {
+    id: 365,
+    name: "Halloumi & Tomato Pita",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Pita bread", amount: "1 pita" },
+      { item: "Halloumi cheese, sliced", amount: "60g" },
+      { item: "Tomato, sliced", amount: "1 tomato" },
+      { item: "Cucumber, sliced", amount: "1/2 cucumber" }
+    ],
+    instructions: "Grill halloumi in a dry pan 2 minutes per side.\nWarm the pita.\nFill with halloumi, tomato and cucumber.\nServe.",
+    protein: 22,
+    carbs: 38,
+    fat: 20,
+    calories: 420,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/4409303/pexels-photo-4409303.jpeg"
+  },
+  {
+    id: 366,
+    name: "Yogurt with Honey & Walnuts",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "200g" },
+      { item: "Honey", amount: "1 tbsp" },
+      { item: "Walnuts, chopped", amount: "15g" }
+    ],
+    instructions: "Spoon yogurt into a bowl.\nDrizzle honey.\nTop with walnuts.\nServe.",
+    protein: 20,
+    carbs: 20,
+    fat: 14,
+    calories: 286,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg"
+  },
+  {
+    id: 367,
+    name: "Strawberry Yogurt Bowl",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "200g" },
+      { item: "Strawberries, sliced", amount: "1 cup" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Slice the strawberries.\nSpoon yogurt into a bowl.\nTop with strawberries.\nDrizzle honey.",
+    protein: 20,
+    carbs: 26,
+    fat: 4,
+    calories: 220,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/32268820/pexels-photo-32268820.jpeg"
+  },
+  {
+    id: 368,
+    name: "Banana Peanut Butter Yogurt",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "200g" },
+      { item: "Banana, sliced", amount: "1/2 banana" },
+      { item: "Peanut butter", amount: "1 tbsp" }
+    ],
+    instructions: "Spoon yogurt into a bowl.\nAdd banana slices.\nSwirl in peanut butter.\nServe.",
+    protein: 24,
+    carbs: 34,
+    fat: 12,
+    calories: 340,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/2531176/pexels-photo-2531176.jpeg"
+  },
+  {
+    id: 369,
+    name: "Date & Tahini Yogurt",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "200g" },
+      { item: "Dates, chopped", amount: "2 dates" },
+      { item: "Tahini", amount: "1 tbsp" }
+    ],
+    instructions: "Chop the dates.\nSpoon yogurt into a bowl.\nTop with dates.\nDrizzle tahini.",
+    protein: 22,
+    carbs: 34,
+    fat: 12,
+    calories: 332,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/29516115/pexels-photo-29516115.jpeg"
+  },
+  {
+    id: 370,
+    name: "Chocolate Protein Yogurt",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "200g" },
+      { item: "Cocoa powder", amount: "1 tbsp" },
+      { item: "Protein powder (whey)", amount: "1/2 scoop" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Mix yogurt with cocoa and protein powder.\nStir until smooth.\nSweeten with honey.\nEat like a pudding.",
+    protein: 36,
+    carbs: 18,
+    fat: 4,
+    calories: 252,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg"
+  },
+  {
+    id: 371,
+    name: "Cottage Cheese with Tomato & Cucumber",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Cottage cheese 5%", amount: "200g" },
+      { item: "Tomato, diced", amount: "1 tomato" },
+      { item: "Cucumber, diced", amount: "1/2 cucumber" },
+      { item: "Black pepper", amount: "pinch" }
+    ],
+    instructions: "Dice the vegetables.\nSpoon cottage into a bowl.\nTop with vegetables.\nSeason with pepper.",
+    protein: 24,
+    carbs: 10,
+    fat: 8,
+    calories: 208,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/4891597/pexels-photo-4891597.jpeg"
+  },
+  {
+    id: 372,
+    name: "Sweet Cottage Bowl with Berries",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Cottage cheese 5%", amount: "200g" },
+      { item: "Frozen berries", amount: "1/2 cup" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Thaw berries for a minute in the microwave.\nSpoon cottage into a bowl.\nTop with berries and juice.\nDrizzle honey.",
+    protein: 24,
+    carbs: 24,
+    fat: 5,
+    calories: 237,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/15435101/pexels-photo-15435101.jpeg"
+  },
+  {
+    id: 373,
+    name: "Cottage & Avocado Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Cottage cheese 5%", amount: "100g" },
+      { item: "Avocado", amount: "1/4 avocado" },
+      { item: "Salt and pepper", amount: "to taste" }
+    ],
+    instructions: "Toast the bread.\nSpread cottage cheese.\nTop with sliced avocado.\nSeason and serve.",
+    protein: 20,
+    carbs: 28,
+    fat: 16,
+    calories: 336,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/1321942/pexels-photo-1321942.jpeg"
+  },
+  {
+    id: 374,
+    name: "Apple Cinnamon Cottage Bowl",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Cottage cheese 5%", amount: "200g" },
+      { item: "Apple, diced", amount: "1 apple" },
+      { item: "Cinnamon", amount: "1/2 tsp" },
+      { item: "Walnuts", amount: "10g" }
+    ],
+    instructions: "Dice the apple.\nSpoon cottage into a bowl.\nTop with apple and walnuts.\nSprinkle cinnamon.",
+    protein: 24,
+    carbs: 26,
+    fat: 5,
+    calories: 245,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/10165775/pexels-photo-10165775.jpeg"
+  },
+  {
+    id: 375,
+    name: "Yogurt & Granola Jar",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "150g" },
+      { item: "Granola", amount: "40g" },
+      { item: "Banana, sliced", amount: "1/2 banana" }
+    ],
+    instructions: "Layer half the yogurt in a jar.\nAdd granola and banana.\nTop with remaining yogurt.\nEat now or take to go.",
+    protein: 18,
+    carbs: 40,
+    fat: 8,
+    calories: 304,
+    prepTime: 3,
+    image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800"
+  },
+  {
+    id: 376,
+    name: "Labneh Plate with Za'atar",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Labneh", amount: "4 tbsp" },
+      { item: "Olive oil", amount: "1 tsp" },
+      { item: "Za'atar", amount: "1 tsp" },
+      { item: "Pita bread", amount: "1/2 pita" },
+      { item: "Cucumber", amount: "1/2 cucumber" }
+    ],
+    instructions: "Spread labneh on a plate.\nDrizzle olive oil and sprinkle za'atar.\nSlice the cucumber.\nServe with warm pita.",
+    protein: 14,
+    carbs: 26,
+    fat: 18,
+    calories: 322,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/4891597/pexels-photo-4891597.jpeg"
+  },
+  {
+    id: 377,
+    name: "Chia Yogurt Pudding",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "200g" },
+      { item: "Chia seeds", amount: "1 tbsp" },
+      { item: "Milk", amount: "3 tbsp" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Mix everything in a jar.\nRest 10 minutes (or overnight).\nStir again.\nServe cold.",
+    protein: 22,
+    carbs: 20,
+    fat: 10,
+    calories: 258,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/27850095/pexels-photo-27850095.jpeg"
+  },
+  {
+    id: 378,
+    name: "Mango Yogurt Bowl",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "200g" },
+      { item: "Mango, diced", amount: "1/2 mango" },
+      { item: "Chia seeds", amount: "1 tsp" }
+    ],
+    instructions: "Dice the mango.\nSpoon yogurt into a bowl.\nTop with mango.\nSprinkle chia seeds.",
+    protein: 20,
+    carbs: 32,
+    fat: 4,
+    calories: 244,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/30265685/pexels-photo-30265685.jpeg"
+  },
+  {
+    id: 379,
+    name: "Cottage & Za'atar Pita",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Pita bread", amount: "1 pita" },
+      { item: "Cottage cheese 5%", amount: "150g" },
+      { item: "Za'atar", amount: "1 tsp" },
+      { item: "Tomato, diced", amount: "1/2 tomato" }
+    ],
+    instructions: "Warm the pita.\nFill with cottage cheese.\nAdd tomato.\nSprinkle za'atar.",
+    protein: 26,
+    carbs: 38,
+    fat: 6,
+    calories: 310,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/7936963/pexels-photo-7936963.jpeg"
+  },
+  {
+    id: 380,
+    name: "Kiwi & Banana Yogurt",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "150g" },
+      { item: "Kiwi, sliced", amount: "1 kiwi" },
+      { item: "Banana, sliced", amount: "1/2 banana" }
+    ],
+    instructions: "Slice the fruit.\nSpoon yogurt into a bowl.\nTop with kiwi and banana.\nServe.",
+    protein: 18,
+    carbs: 36,
+    fat: 4,
+    calories: 252,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/32268820/pexels-photo-32268820.jpeg"
+  },
+  {
+    id: 381,
+    name: "Classic Banana Oatmeal",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Milk", amount: "1 cup" },
+      { item: "Banana, sliced", amount: "1/2 banana" },
+      { item: "Cinnamon", amount: "1/2 tsp" }
+    ],
+    instructions: "Cook oats in milk for 4-5 minutes.\nStir often.\nTop with banana.\nSprinkle cinnamon.",
+    protein: 14,
+    carbs: 60,
+    fat: 8,
+    calories: 368,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/10165864/pexels-photo-10165864.jpeg"
+  },
+  {
+    id: 382,
+    name: "Peanut Butter Oatmeal",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Milk", amount: "1 cup" },
+      { item: "Peanut butter", amount: "1 tbsp" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Cook oats in milk for 4-5 minutes.\nStir in peanut butter.\nDrizzle honey.\nServe warm.",
+    protein: 18,
+    carbs: 52,
+    fat: 16,
+    calories: 424,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg"
+  },
+  {
+    id: 383,
+    name: "Apple Pie Overnight Oats",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Milk", amount: "150ml" },
+      { item: "Apple, grated", amount: "1/2 apple" },
+      { item: "Cinnamon", amount: "1/2 tsp" }
+    ],
+    instructions: "Mix everything in a jar.\nRefrigerate overnight.\nStir in the morning.\nEat cold or warm.",
+    protein: 14,
+    carbs: 55,
+    fat: 8,
+    calories: 348,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/27850095/pexels-photo-27850095.jpeg"
+  },
+  {
+    id: 384,
+    name: "Banana Bread Overnight Oats",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Milk", amount: "150ml" },
+      { item: "Banana, mashed", amount: "1/2 banana" },
+      { item: "Walnuts, chopped", amount: "10g" },
+      { item: "Cinnamon", amount: "1/2 tsp" }
+    ],
+    instructions: "Mash banana in a jar.\nAdd oats, milk and cinnamon, stir.\nRefrigerate overnight.\nTop with walnuts.",
+    protein: 16,
+    carbs: 60,
+    fat: 10,
+    calories: 394,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/704971/pexels-photo-704971.jpeg"
+  },
+  {
+    id: 385,
+    name: "Chocolate Banana Oatmeal",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Milk", amount: "1 cup" },
+      { item: "Cocoa powder", amount: "1 tbsp" },
+      { item: "Banana", amount: "1/2 banana" }
+    ],
+    instructions: "Cook oats with milk and cocoa for 5 minutes.\nMash in half the banana.\nSlice the rest on top.\nServe warm.",
+    protein: 14,
+    carbs: 62,
+    fat: 8,
+    calories: 376,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/10165864/pexels-photo-10165864.jpeg"
+  },
+  {
+    id: 386,
+    name: "Berry Overnight Oats",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Greek yogurt", amount: "100g" },
+      { item: "Milk", amount: "100ml" },
+      { item: "Frozen berries", amount: "1/2 cup" }
+    ],
+    instructions: "Mix oats, yogurt and milk in a jar.\nTop with frozen berries.\nRefrigerate overnight.\nStir and eat.",
+    protein: 18,
+    carbs: 55,
+    fat: 8,
+    calories: 364,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/27850095/pexels-photo-27850095.jpeg"
+  },
+  {
+    id: 387,
+    name: "Date & Tahini Oatmeal",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Water", amount: "1 cup" },
+      { item: "Dates, chopped", amount: "3 dates" },
+      { item: "Tahini", amount: "1 tbsp" }
+    ],
+    instructions: "Cook oats in water with a pinch of salt.\nStir in the dates.\nDrizzle tahini on top.\nServe warm.",
+    protein: 12,
+    carbs: 62,
+    fat: 14,
+    calories: 422,
+    prepTime: 7,
+    image: "https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg"
+  },
+  {
+    id: 388,
+    name: "Cereal with Milk & Banana",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole grain cereal", amount: "40g" },
+      { item: "Milk", amount: "1 cup" },
+      { item: "Banana, sliced", amount: "1/2 banana" }
+    ],
+    instructions: "Pour cereal into a bowl.\nAdd milk.\nTop with banana.\nEat right away.",
+    protein: 12,
+    carbs: 55,
+    fat: 5,
+    calories: 313,
+    prepTime: 2,
+    image: "https://images.pexels.com/photos/13273778/pexels-photo-13273778.jpeg"
+  },
+  {
+    id: 389,
+    name: "Granola with Milk & Strawberries",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Granola", amount: "50g" },
+      { item: "Milk", amount: "1 cup" },
+      { item: "Strawberries, sliced", amount: "1/2 cup" }
+    ],
+    instructions: "Pour granola into a bowl.\nAdd milk.\nTop with strawberries.\nServe.",
+    protein: 14,
+    carbs: 58,
+    fat: 12,
+    calories: 396,
+    prepTime: 2,
+    image: "https://images.pexels.com/photos/13273778/pexels-photo-13273778.jpeg"
+  },
+  {
+    id: 390,
+    name: "Cinnamon Quinoa Porridge",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Cooked quinoa", amount: "3/4 cup" },
+      { item: "Milk", amount: "1/2 cup" },
+      { item: "Cinnamon", amount: "1/2 tsp" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Warm quinoa with milk for 5 minutes.\nStir in cinnamon.\nSweeten with honey.\nServe warm.",
+    protein: 14,
+    carbs: 45,
+    fat: 8,
+    calories: 308,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/15860798/pexels-photo-15860798.jpeg"
+  },
+  {
+    id: 391,
+    name: "Microwave Protein Oatmeal with Egg",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "40g" },
+      { item: "Milk", amount: "100ml" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Cinnamon", amount: "1/2 tsp" }
+    ],
+    instructions: "Whisk everything in a mug.\nMicrowave 1 minute, stir.\nMicrowave 40 more seconds.\nLet it rest 1 minute and eat.",
+    protein: 20,
+    carbs: 34,
+    fat: 10,
+    calories: 306,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/10165864/pexels-photo-10165864.jpeg"
+  },
+  {
+    id: 392,
+    name: "Coconut Overnight Oats",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Rolled oats", amount: "50g" },
+      { item: "Light coconut milk", amount: "150ml" },
+      { item: "Chia seeds", amount: "1 tsp" },
+      { item: "Banana, sliced", amount: "1/2 banana" }
+    ],
+    instructions: "Mix oats, coconut milk and chia.\nRefrigerate overnight.\nTop with banana.\nServe cold.",
+    protein: 10,
+    carbs: 50,
+    fat: 18,
+    calories: 402,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/704971/pexels-photo-704971.jpeg"
+  },
+  {
+    id: 393,
+    name: "2-Ingredient Banana Pancakes",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Banana, ripe", amount: "1 banana" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Oil for cooking", amount: "1 tsp" }
+    ],
+    instructions: "Mash banana and whisk with eggs.\nHeat a lightly oiled pan.\nCook small pancakes 1-2 minutes per side.\nServe warm.",
+    protein: 13,
+    carbs: 28,
+    fat: 10,
+    calories: 254,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg"
+  },
+  {
+    id: 394,
+    name: "Quick Cottage Cheese Pancakes",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Cottage cheese 5%", amount: "150g" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Flour", amount: "3 tbsp" },
+      { item: "Oil for cooking", amount: "1 tsp" }
+    ],
+    instructions: "Mix cottage, egg and flour.\nHeat a lightly oiled pan.\nCook spoonfuls 2 minutes per side.\nServe with honey or jam.",
+    protein: 26,
+    carbs: 30,
+    fat: 10,
+    calories: 314,
+    prepTime: 15,
+    image: "https://images.pexels.com/photos/17906653/pexels-photo-17906653.jpeg"
+  },
+  {
+    id: 395,
+    name: "Oat Flour Pancakes",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats, blended", amount: "50g" },
+      { item: "Milk", amount: "100ml" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Baking powder", amount: "1/2 tsp" }
+    ],
+    instructions: "Blend oats into flour.\nWhisk with milk, egg and baking powder.\nCook small pancakes in a non-stick pan.\nServe with fruit.",
+    protein: 16,
+    carbs: 50,
+    fat: 10,
+    calories: 354,
+    prepTime: 15,
+    image: "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800"
+  },
+  {
+    id: 396,
+    name: "Greek Yogurt Pancakes",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Greek yogurt", amount: "150g" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Flour", amount: "1/3 cup" },
+      { item: "Baking powder", amount: "1/2 tsp" }
+    ],
+    instructions: "Whisk yogurt and egg.\nFold in flour and baking powder.\nCook pancakes 2 minutes per side.\nServe.",
+    protein: 18,
+    carbs: 46,
+    fat: 10,
+    calories: 346,
+    prepTime: 15,
+    image: "https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg"
+  },
+  {
+    id: 397,
+    name: "Chocolate Protein Mug Cake",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Protein powder (whey)", amount: "1 scoop" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Cocoa powder", amount: "1 tbsp" },
+      { item: "Banana, mashed", amount: "1/2 banana" },
+      { item: "Baking powder", amount: "pinch" }
+    ],
+    instructions: "Mix everything in a mug.\nMicrowave 60-75 seconds.\nLet it cool 1 minute.\nEat from the mug.",
+    protein: 28,
+    carbs: 22,
+    fat: 6,
+    calories: 254,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg"
+  },
+  {
+    id: 398,
+    name: "Quick Cinnamon French Toast",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Milk", amount: "1/4 cup" },
+      { item: "Cinnamon", amount: "1/2 tsp" }
+    ],
+    instructions: "Whisk egg, milk and cinnamon.\nSoak the bread.\nCook in a non-stick pan 2 minutes per side.\nServe with honey or fruit.",
+    protein: 18,
+    carbs: 40,
+    fat: 12,
+    calories: 340,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/15820912/pexels-photo-15820912.jpeg"
+  },
+  {
+    id: 399,
+    name: "Savory Za'atar French Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Za'atar", amount: "1 tsp" },
+      { item: "Oil for cooking", amount: "1 tsp" }
+    ],
+    instructions: "Whisk eggs with za'atar and salt.\nSoak the bread.\nFry 2 minutes per side.\nServe with vegetables.",
+    protein: 14,
+    carbs: 30,
+    fat: 12,
+    calories: 284,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/103124/pexels-photo-103124.jpeg"
+  },
+  {
+    id: 400,
+    name: "Crepe with Cottage & Jam",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Flour", amount: "1/3 cup" },
+      { item: "Milk", amount: "1/2 cup" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Cottage cheese 5%", amount: "60g" },
+      { item: "Jam", amount: "1 tsp" }
+    ],
+    instructions: "Whisk flour, milk and egg into a thin batter.\nCook thin crepes in a non-stick pan.\nFill with cottage and jam.\nRoll and serve.",
+    protein: 22,
+    carbs: 40,
+    fat: 10,
+    calories: 338,
+    prepTime: 15,
+    image: "https://images.pexels.com/photos/17906653/pexels-photo-17906653.jpeg"
+  },
+  {
+    id: 401,
+    name: "Apple Cinnamon Pancakes",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Flour", amount: "1/3 cup" },
+      { item: "Egg", amount: "1 egg" },
+      { item: "Milk", amount: "1/3 cup" },
+      { item: "Apple, grated", amount: "1/2 apple" },
+      { item: "Cinnamon", amount: "1/2 tsp" }
+    ],
+    instructions: "Whisk flour, egg, milk and cinnamon.\nFold in grated apple.\nCook pancakes 2 minutes per side.\nServe warm.",
+    protein: 14,
+    carbs: 50,
+    fat: 9,
+    calories: 337,
+    prepTime: 15,
+    image: "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800"
+  },
+  {
+    id: 402,
+    name: "Peanut Butter Banana Pancakes",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Banana", amount: "1 banana" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Peanut butter", amount: "1 tbsp" },
+      { item: "Rolled oats", amount: "20g" }
+    ],
+    instructions: "Blend everything until smooth.\nCook small pancakes in a non-stick pan.\nFlip after bubbles appear.\nServe.",
+    protein: 18,
+    carbs: 40,
+    fat: 16,
+    calories: 376,
+    prepTime: 12,
+    image: "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800"
+  },
+  {
+    id: 403,
+    name: "Chocolate Chia Pudding",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Chia seeds", amount: "3 tbsp" },
+      { item: "Soy milk", amount: "1 cup" },
+      { item: "Cocoa powder", amount: "1 tbsp" },
+      { item: "Silan (date syrup)", amount: "1 tsp" }
+    ],
+    instructions: "Whisk everything in a jar.\nRest 5 minutes and whisk again.\nRefrigerate overnight.\nEat cold.",
+    protein: 10,
+    carbs: 28,
+    fat: 14,
+    calories: 278,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/27850095/pexels-photo-27850095.jpeg"
+  },
+  {
+    id: 404,
+    name: "Microwave Baked Apple with Yogurt",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Apple, sliced", amount: "1 apple" },
+      { item: "Cinnamon", amount: "1/2 tsp" },
+      { item: "Greek yogurt", amount: "150g" },
+      { item: "Honey", amount: "1 tsp" }
+    ],
+    instructions: "Toss apple slices with cinnamon.\nMicrowave covered for 3 minutes.\nServe over yogurt.\nDrizzle honey.",
+    protein: 16,
+    carbs: 38,
+    fat: 4,
+    calories: 252,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/32268820/pexels-photo-32268820.jpeg"
+  },
+  {
+    id: 405,
+    name: "Frozen Banana Soft-Serve Bowl",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Banana, frozen", amount: "2 bananas" },
+      { item: "Peanut butter", amount: "1 tsp" },
+      { item: "Cocoa powder", amount: "1 tsp" }
+    ],
+    instructions: "Blend frozen banana until creamy.\nAdd cocoa and blend again.\nSpoon into a bowl.\nTop with peanut butter.",
+    protein: 8,
+    carbs: 54,
+    fat: 10,
+    calories: 338,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/19802449/pexels-photo-19802449.jpeg"
+  },
+  {
+    id: 406,
+    name: "Banana Date Smoothie",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Banana", amount: "1 banana" },
+      { item: "Dates", amount: "3 dates" },
+      { item: "Milk", amount: "1 cup" },
+      { item: "Ice cubes", amount: "4 cubes" }
+    ],
+    instructions: "Pit the dates.\nBlend everything until smooth.\nPour into a glass.\nDrink right away.",
+    protein: 12,
+    carbs: 70,
+    fat: 6,
+    calories: 382,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/33835510/pexels-photo-33835510.jpeg"
+  },
+  {
+    id: 407,
+    name: "Strawberry Banana Smoothie",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Strawberries", amount: "1 cup" },
+      { item: "Banana", amount: "1 banana" },
+      { item: "Greek yogurt", amount: "100g" },
+      { item: "Milk", amount: "1/2 cup" }
+    ],
+    instructions: "Add everything to a blender.\nBlend 45 seconds.\nAdd water if too thick.\nServe cold.",
+    protein: 14,
+    carbs: 50,
+    fat: 4,
+    calories: 292,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/31472329/pexels-photo-31472329.jpeg"
+  },
+  {
+    id: 408,
+    name: "Green Spinach Banana Smoothie",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Spinach", amount: "1 cup" },
+      { item: "Banana", amount: "1 banana" },
+      { item: "Apple", amount: "1/2 apple" },
+      { item: "Water", amount: "1 cup" }
+    ],
+    instructions: "Add everything to a blender.\nBlend until smooth.\nAdd ice if you like.\nServe.",
+    protein: 6,
+    carbs: 45,
+    fat: 4,
+    calories: 240,
+    prepTime: 4,
+    image: "https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=800"
+  },
+  {
+    id: 409,
+    name: "Chocolate Protein Shake",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Milk", amount: "1 cup" },
+      { item: "Protein powder (whey)", amount: "1 scoop" },
+      { item: "Cocoa powder", amount: "1 tsp" },
+      { item: "Banana", amount: "1/2 banana" }
+    ],
+    instructions: "Add everything to a blender.\nBlend 30 seconds.\nPour into a glass.\nDrink right away.",
+    protein: 32,
+    carbs: 30,
+    fat: 5,
+    calories: 293,
+    prepTime: 3,
+    image: "https://images.pexels.com/photos/33835510/pexels-photo-33835510.jpeg"
+  },
+  {
+    id: 410,
+    name: "Mango Lassi Smoothie",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Mango", amount: "1 mango" },
+      { item: "Greek yogurt", amount: "150g" },
+      { item: "Milk", amount: "1/2 cup" }
+    ],
+    instructions: "Peel and cube the mango.\nBlend with yogurt and milk.\nAdd ice if you like.\nServe cold.",
+    protein: 14,
+    carbs: 50,
+    fat: 4,
+    calories: 292,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/1640770/pexels-photo-1640770.jpeg"
+  },
+  {
+    id: 411,
+    name: "Quick Berry Smoothie Bowl",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Frozen berries", amount: "1 cup" },
+      { item: "Banana", amount: "1/2 banana" },
+      { item: "Greek yogurt", amount: "100g" },
+      { item: "Granola", amount: "2 tbsp" }
+    ],
+    instructions: "Blend berries, banana and yogurt until thick.\nPour into a bowl.\nTop with granola.\nEat with a spoon.",
+    protein: 16,
+    carbs: 50,
+    fat: 8,
+    calories: 336,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/31472329/pexels-photo-31472329.jpeg"
+  },
+  {
+    id: 412,
+    name: "Tahini Banana Shake",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Banana", amount: "1 banana" },
+      { item: "Tahini", amount: "1 tbsp" },
+      { item: "Soy milk", amount: "1 cup" },
+      { item: "Silan (date syrup)", amount: "1 tsp" }
+    ],
+    instructions: "Add everything to a blender.\nBlend until smooth.\nPour into a glass.\nServe cold.",
+    protein: 10,
+    carbs: 50,
+    fat: 16,
+    calories: 384,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/33835510/pexels-photo-33835510.jpeg"
+  },
+  {
+    id: 413,
+    name: "Oat & Apple Smoothie",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Rolled oats", amount: "30g" },
+      { item: "Apple", amount: "1 apple" },
+      { item: "Milk", amount: "1 cup" },
+      { item: "Cinnamon", amount: "pinch" }
+    ],
+    instructions: "Core and chop the apple.\nBlend everything for 60 seconds.\nPour into a glass.\nServe.",
+    protein: 14,
+    carbs: 58,
+    fat: 6,
+    calories: 342,
+    prepTime: 4,
+    image: "https://images.pexels.com/photos/33835510/pexels-photo-33835510.jpeg"
+  },
+  {
+    id: 414,
+    name: "Kiwi Banana Smoothie",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Kiwi", amount: "2 kiwis" },
+      { item: "Banana", amount: "1 banana" },
+      { item: "Ice cubes", amount: "4 cubes" },
+      { item: "Water", amount: "1/2 cup" }
+    ],
+    instructions: "Peel the kiwis.\nBlend everything until smooth.\nPour into a glass.\nDrink right away.",
+    protein: 4,
+    carbs: 52,
+    fat: 2,
+    calories: 242,
+    prepTime: 4,
+    image: "https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=800"
+  },
+  {
+    id: 415,
+    name: "Peanut Butter Chocolate Smoothie Bowl",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Banana, frozen", amount: "1 banana" },
+      { item: "Peanut butter", amount: "1 tbsp" },
+      { item: "Cocoa powder", amount: "1 tsp" },
+      { item: "Milk", amount: "1/2 cup" },
+      { item: "Protein powder (whey)", amount: "1/2 scoop" }
+    ],
+    instructions: "Blend everything until thick.\nPour into a bowl.\nAdd sliced banana on top if you like.\nEat with a spoon.",
+    protein: 26,
+    carbs: 50,
+    fat: 16,
+    calories: 448,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/19802449/pexels-photo-19802449.jpeg"
+  },
+  {
+    id: 416,
+    name: "Israeli Salad with Eggs & Pita",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Cucumber, diced", amount: "1 cucumber" },
+      { item: "Tomato, diced", amount: "1 tomato" },
+      { item: "Eggs, hard-boiled", amount: "2 eggs" },
+      { item: "Pita bread", amount: "1/2 pita" },
+      { item: "Olive oil", amount: "1 tsp" },
+      { item: "Lemon juice", amount: "1 tsp" }
+    ],
+    instructions: "Dice cucumber and tomato finely.\nDress with olive oil, lemon and salt.\nHalve the eggs.\nServe with warm pita.",
+    protein: 16,
+    carbs: 34,
+    fat: 14,
+    calories: 326,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/30472978/pexels-photo-30472978.jpeg"
+  },
+  {
+    id: 417,
+    name: "Pita with Labneh & Vegetables",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Pita bread", amount: "1 pita" },
+      { item: "Labneh", amount: "3 tbsp" },
+      { item: "Cucumber, sliced", amount: "1/2 cucumber" },
+      { item: "Tomato, sliced", amount: "1/2 tomato" },
+      { item: "Olive oil", amount: "1 tsp" }
+    ],
+    instructions: "Warm the pita.\nSpread labneh inside.\nAdd cucumber and tomato.\nDrizzle olive oil.",
+    protein: 14,
+    carbs: 40,
+    fat: 12,
+    calories: 324,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/4891597/pexels-photo-4891597.jpeg"
+  },
+  {
+    id: 418,
+    name: "Hummus Bowl with Egg",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Hummus", amount: "1/2 cup" },
+      { item: "Egg, hard-boiled", amount: "1 egg" },
+      { item: "Olive oil", amount: "1 tsp" },
+      { item: "Paprika", amount: "pinch" },
+      { item: "Pita bread", amount: "1/2 pita" }
+    ],
+    instructions: "Spread hummus in a bowl.\nTop with halved egg.\nDrizzle olive oil and paprika.\nServe with pita.",
+    protein: 18,
+    carbs: 30,
+    fat: 20,
+    calories: 372,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/1618898/pexels-photo-1618898.jpeg"
+  },
+  {
+    id: 419,
+    name: "Tomato & Olive Oil Toast",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Tomato", amount: "1 tomato" },
+      { item: "Olive oil", amount: "1 tsp" },
+      { item: "Garlic", amount: "1 clove" }
+    ],
+    instructions: "Toast the bread.\nRub with cut garlic.\nGrate tomato on top.\nDrizzle olive oil and salt.",
+    protein: 6,
+    carbs: 30,
+    fat: 10,
+    calories: 234,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/7936963/pexels-photo-7936963.jpeg"
+  },
+  {
+    id: 420,
+    name: "Cucumber, Feta & Olive Plate",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Cucumber, sliced", amount: "1 cucumber" },
+      { item: "Feta cheese", amount: "40g" },
+      { item: "Olives", amount: "6 olives" },
+      { item: "Whole wheat bread", amount: "1 slice" }
+    ],
+    instructions: "Slice the cucumber.\nCube the feta.\nArrange with olives on a plate.\nServe with bread.",
+    protein: 12,
+    carbs: 10,
+    fat: 16,
+    calories: 232,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/1211887/pexels-photo-1211887.jpeg"
+  },
+  {
+    id: 421,
+    name: "Avocado Egg Salad",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Eggs, hard-boiled", amount: "2 eggs" },
+      { item: "Avocado", amount: "1/2 avocado" },
+      { item: "Lemon juice", amount: "1 tsp" },
+      { item: "Salt and pepper", amount: "to taste" }
+    ],
+    instructions: "Chop the eggs.\nMash with avocado and lemon.\nSeason with salt and pepper.\nEat on toast or crackers.",
+    protein: 14,
+    carbs: 8,
+    fat: 22,
+    calories: 286,
+    prepTime: 10,
+    image: "https://images.pexels.com/photos/30472978/pexels-photo-30472978.jpeg"
+  },
+  {
+    id: 422,
+    name: "Tuna & Corn Wrap",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Whole wheat tortilla", amount: "1 tortilla" },
+      { item: "Canned tuna in water", amount: "1 can" },
+      { item: "Corn kernels", amount: "2 tbsp" },
+      { item: "Light mayonnaise", amount: "1 tsp" }
+    ],
+    instructions: "Mix tuna, corn and mayonnaise.\nSpread on the tortilla.\nRoll up tightly.\nCut in half and serve.",
+    protein: 30,
+    carbs: 34,
+    fat: 8,
+    calories: 328,
+    prepTime: 5,
+    image: "https://images.pexels.com/photos/8983407/pexels-photo-8983407.jpeg"
+  },
+  {
+    id: 423,
+    name: "Smoked Salmon & Scrambled Eggs",
+    mealType: "breakfast",
+    kosher: "parve",
+    ingredients: [
+      { item: "Smoked salmon", amount: "60g" },
+      { item: "Eggs", amount: "2 eggs" },
+      { item: "Fresh dill", amount: "1 tsp" },
+      { item: "Lemon juice", amount: "1 tsp" }
+    ],
+    instructions: "Scramble the eggs softly.\nPlate with smoked salmon.\nTop with dill.\nAdd a squeeze of lemon.",
+    protein: 28,
+    carbs: 2,
+    fat: 16,
+    calories: 264,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/12961894/pexels-photo-12961894.jpeg"
+  },
+  {
+    id: 424,
+    name: "Fried Halloumi & Tomatoes",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Halloumi cheese, sliced", amount: "80g" },
+      { item: "Tomato, sliced", amount: "1 tomato" },
+      { item: "Olive oil", amount: "1 tsp" },
+      { item: "Za'atar", amount: "1/2 tsp" }
+    ],
+    instructions: "Fry halloumi in olive oil until golden.\nSlice the tomato.\nPlate together.\nSprinkle za'atar.",
+    protein: 20,
+    carbs: 6,
+    fat: 22,
+    calories: 302,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/1211887/pexels-photo-1211887.jpeg"
+  },
+  {
+    id: 425,
+    name: "Spinach & Cheese Toastie",
+    mealType: "breakfast",
+    kosher: "dairy",
+    ingredients: [
+      { item: "Whole wheat bread", amount: "2 slices" },
+      { item: "Spinach", amount: "1/2 cup" },
+      { item: "Yellow cheese (light)", amount: "30g" },
+      { item: "Olive oil spray", amount: "1 spray" }
+    ],
+    instructions: "Fill the bread with spinach and cheese.\nSpray the outside.\nToast in a pan until golden and melted.\nCut and serve.",
+    protein: 20,
+    carbs: 30,
+    fat: 14,
+    calories: 326,
+    prepTime: 8,
+    image: "https://images.pexels.com/photos/4409303/pexels-photo-4409303.jpeg"
+  },
+  // easy breakfasts end
+
   // more lunch recipes (kosher: meat / dairy / parve) start
   {
     id: 276,

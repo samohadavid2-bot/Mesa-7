@@ -111,3 +111,71 @@
   font-size: 0.9em;
   margin-left: 6px;
 }
+
+/* ---------- "% of ingredients you have" ---------- */
+.percent-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.percentBox {
+  margin-top: 12px;
+}
+
+.percentRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.percentText {
+  color: #334155;
+  font-weight: 600;
+}
+
+.percentNum {
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.percentTrack {
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.percentFill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.level-full .percentFill, .percent-badge.level-full { background: #15803d; }
+.level-high .percentFill, .percent-badge.level-high { background: #22c55e; }
+.level-mid .percentFill, .percent-badge.level-mid { background: #f59e0b; }
+.level-low .percentFill, .percent-badge.level-low { background: #94a3b8; }
+
+.level-full .percentNum { color: #15803d; }
+.level-high .percentNum { color: #16a34a; }
+.level-mid .percentNum { color: #b45309; }
+.level-low .percentNum { color: #64748b; }
+
+.sortTabs .filterTab {
+  font-size: 12px;
+  padding: 5px 12px;
+}
+
+.filterRow[hidden] {
+  display: none;
+}

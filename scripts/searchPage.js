@@ -3,7 +3,8 @@ import { closeRecipePopup } from "./recipesPopup.js";
 import addToToday from "./tracker.js";
 import { createRecipeCard } from "./recipeCard.js";
 import { MEAL_TYPES, KOSHER_TYPES, getMealType, getKosherType, currentMealType } from "./recipeMeta.js";
-import { spokenToKeys, parseRecipeIngredient, INGREDIENT_BY_KEY } from "./ingredients.js";
+import { spokenToKeys, parseRecipeIngredient, INGREDIENT_BY_KEY, matchRecipe } from "./ingredients.js";
+import { loadHaveKeys } from "./fridgeStore.js";
 window.closeRecipePopup = closeRecipePopup;
 
 // kept for backwards compatibility (other code imported `add` from this file)
@@ -16,11 +17,20 @@ const selectFoodDiv = document.querySelector(".selectFood");
 const typeFoodTitle = document.querySelector(".typeFoodTitle");
 const mealTabs = document.querySelector(".mealTabs");
 const kosherTabs = document.querySelector(".kosherTabs");
+const sortTabs = document.querySelector(".sortTabs");
+
+// what the user has at home (entered on the Fridge page) -> "% you have" on every recipe
+const haveKeys = loadHaveKeys();
+const SORT_OPTIONS = [
+  { key: "default", label: "Default order" },
+  { key: "percent", label: "🧊 % I have" }
+];
 
 // ---------- filters ----------
 let mealFilter = currentMealType();   // starts with the meal that fits the time of day
 let kosherFilter = "all";
 let selectFood = [];                  // ingredients / names the user searched for
+let sortBy = haveKeys.length ? "percent" : "default";
 
 function renderTabs(container, options, active, onPick) {
   if (!container) return;
@@ -39,6 +49,10 @@ function renderTabs(container, options, active, onPick) {
 function renderFilters() {
   renderTabs(mealTabs, MEAL_TYPES, mealFilter, (key) => { mealFilter = key; update(); });
   renderTabs(kosherTabs, KOSHER_TYPES, kosherFilter, (key) => { kosherFilter = key; update(); });
+  if (sortTabs) {
+    sortTabs.hidden = !haveKeys.length;
+    renderTabs(sortTabs, SORT_OPTIONS, sortBy, (key) => { sortBy = key; update(); });
+  }
 }
 
 const recipeKeys = new Map();   // recipe id -> Set of ingredient keys
@@ -86,8 +100,13 @@ function update() {
     return;
   }
 
-  for (const recipe of list) {
-    foodList.appendChild(createRecipeCard(recipe));
+  const items = list.map(recipe => ({ recipe, match: haveKeys.length ? matchRecipe(recipe, haveKeys) : null }));
+  if (sortBy === "percent" && haveKeys.length) {
+    items.sort((a, b) => b.match.score - a.match.score || a.match.missing.length - b.match.missing.length);
+  }
+
+  for (const { recipe, match } of items) {
+    foodList.appendChild(createRecipeCard(recipe, null, match));
   }
 }
 

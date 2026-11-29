@@ -5,30 +5,20 @@ import { MEAL_TYPES, KOSHER_TYPES, getMealType, getKosherType } from "./recipeMe
 import { INGREDIENTS, PANTRY_CHOICES, DEFAULT_PANTRY, textToKey, spokenToKeys, keyLabel, keyLabelHe, keyEmoji, ingredientHe, findRecipes } from "./ingredients.js";
 import { HE_CATEGORIES } from "./ingredientsHe.js";
 import { listen, voiceSupported, VoiceError } from "./voiceInput.js";
+import { FRIDGE_STORAGE, PANTRY_STORAGE, loadFridge, loadPantry } from "./fridgeStore.js";
 import { PROVIDERS, getProvider, setProvider, getApiKey, setApiKey, prepareImage, scanFridge, ScanError } from "./fridgeScan.js";
 window.closeRecipePopup = closeRecipePopup;
 
 const MAX_PHOTOS = 4;
-const FRIDGE_STORAGE = "mesaFridge";     // [{ key, name, quantity, confidence }]
-const PANTRY_STORAGE = "mesaPantry";     // [key]
 
 const $ = (sel) => document.querySelector(sel);
 
 // ---------- state ----------
 let photos = [];                                   // [{ dataUrl, base64, mediaType }]
-let fridge = loadJSON(FRIDGE_STORAGE, []);
-let pantry = loadJSON(PANTRY_STORAGE, DEFAULT_PANTRY);
+let fridge = loadFridge();
+let pantry = loadPantry();
 let mealFilter = "all";
 let kosherFilter = "all";
-
-function loadJSON(key, fallback) {
-  try {
-    const v = JSON.parse(localStorage.getItem(key));
-    return Array.isArray(v) ? v : fallback;
-  } catch {
-    return fallback;
-  }
-}
 
 function saveFridge() {
   localStorage.setItem(FRIDGE_STORAGE, JSON.stringify(fridge));
@@ -409,24 +399,14 @@ function renderTabs(container, options, active, onPick) {
 }
 
 function matchInfo(match) {
-  const box = document.createElement("div");
-  box.className = "matchInfo";
-
-  const have = document.createElement("p");
-  have.className = "matchHave";
-  have.textContent = `✓ You have ${match.have.length} of ${match.have.length + match.missing.length} ingredients`;
-  box.appendChild(have);
-
-  if (match.missing.length) {
-    const missing = document.createElement("p");
-    missing.className = "matchMissing";
-    missing.textContent = "✗ Missing: " + match.missing.map(item => {
-      const he = ingredientHe(item);
-      return he ? `${item} (${he})` : item;
-    }).join(", ");
-    box.appendChild(missing);
-  }
-  return box;
+  if (!match.missing.length) return null;
+  const missing = document.createElement("p");
+  missing.className = "matchInfo matchMissing";
+  missing.textContent = "✗ Missing: " + match.missing.map(item => {
+    const he = ingredientHe(item);
+    return he ? `${item} (${he})` : item;
+  }).join(", ");
+  return missing;
 }
 
 function renderResults() {
@@ -449,12 +429,16 @@ function renderResults() {
     (kosherFilter === "all" || getKosherType(r) === kosherFilter)
   );
   const haveKeys = [...new Set([...fridge.map(f => f.key), ...pantry])];
-  const matches = findRecipes(filtered, haveKeys, { maxMissing: 2 });
+  const matches = findRecipes(filtered, haveKeys, { maxMissing: Infinity });
 
   const groups = [
     { title: "✅ Ready to cook", hint: "You have everything", items: matches.filter(m => m.missing.length === 0) },
     { title: "🛒 Missing 1 ingredient", hint: "", items: matches.filter(m => m.missing.length === 1) },
-    { title: "🛒 Missing 2 ingredients", hint: "", items: matches.filter(m => m.missing.length === 2) }
+    { title: "🛒 Missing 2 ingredients", hint: "", items: matches.filter(m => m.missing.length === 2) },
+    {
+      title: "📊 Other recipes, by % you have", hint: "",
+      items: matches.filter(m => m.missing.length > 2).sort((a, b) => b.score - a.score)
+    }
   ];
 
   if (matches.length === 0) {
@@ -474,10 +458,22 @@ function renderResults() {
 
     const list = document.createElement("div");
     list.className = "foodList";
-    for (const match of group.items.slice(0, 30)) {
-      list.appendChild(createRecipeCard(match.recipe, matchInfo(match)));
-    }
-    results.appendChild(list);
+    const PAGE = 20;
+    let shown = 0;
+    const showMore = document.createElement("button");
+    showMore.type = "button";
+    showMore.className = "showMoreBtn";
+    const addPage = () => {
+      for (const match of group.items.slice(shown, shown + PAGE)) {
+        list.appendChild(createRecipeCard(match.recipe, matchInfo(match), match));
+      }
+      shown = Math.min(shown + PAGE, group.items.length);
+      showMore.hidden = shown >= group.items.length;
+      showMore.textContent = `Show more (${group.items.length - shown})`;
+    };
+    showMore.addEventListener("click", addPage);
+    addPage();
+    results.append(list, showMore);
   }
 }
 
